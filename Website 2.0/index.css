@@ -1,0 +1,587 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Quicksand',sans-serif;
+}
+
+body{
+background:#f3f3f3;
+}
+
+header{
+background:#AED8E6;
+padding:15px 40px;
+}
+
+.header-inner{
+max-width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+#web_name{
+font-size:28px;
+font-weight:600;
+color:#333;
+}
+
+#navbar ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+#navbar a{
+text-decoration:none;
+color:#333;
+font-size:16px;
+transition: 0.25s ease;
+}
+
+#navbar a:hover {
+  background: #5b8bd6;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+}
+
+.hero-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  left: 13%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  padding: 15px 25px;
+  font-size: clamp(28px, 4vw, 48px);
+  border-radius: 10px;
+  max-width: 450px;
+  text-align: left;
+}
+
+
+.feature-section{
+background:#1f4d7a;
+display:flex;
+justify-content:center;
+gap:15%;
+padding:35px 20px;
+}
+
+.feature-card{
+color:#ffffff;
+padding:20px;
+width:220px;
+border-radius:10px;
+text-align:center;
+}
+
+.feature-card h3{
+margin-bottom:8px;
+color:#ffffff;
+}
+
+
+.main-wrapper{
+max-width:100%;
+margin:auto;
+}
+
+
+#Dog-Adoption-Section{
+text-align:center;
+padding: 40px 0;
+margin: 0 auto;
+max-width: 900px;
+}
+
+#Dog-Adoption-Section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.sub-title {
+  margin-bottom: 37px;
+  font-size: 18px;
+  color: #666;
+}
+
+#Dog-Container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 900px;
+  min-height: 820px;
+  margin: 0 auto 30px auto;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+#Dog-Container.loading{
+    opacity: 0;
+}
+
+.dog-card {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 0.4s ease forwards;
+}
+
+.dog-card h3{
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.dog-card:nth-child(1) { animation-delay: 0.05s; }
+.dog-card:nth-child(2) { animation-delay: 0.10s; }
+.dog-card:nth-child(3) { animation-delay: 0.15s; }
+.dog-card:nth-child(4) { animation-delay: 0.20s; }
+.dog-card:nth-child(5) { animation-delay: 0.25s; }
+.dog-card:nth-child(6) { animation-delay: 0.30s; }
+.dog-card:nth-child(7) { animation-delay: 0.35s; }
+.dog-card:nth-child(8) { animation-delay: 0.40s; }
+.dog-card:nth-child(9) { animation-delay: 0.45s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dog-card{
+background:white;
+border-radius:10px;
+padding-bottom: 10px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+.dog-skeleton {
+  height: 240px;
+  background: #ddd;
+  border-radius: 12px;
+  animation: pulse 1.2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.dog-card img{
+width:100%;
+height:140px;
+object-fit:cover;
+border-radius:6px;
+margin-bottom:8px;
+}
+
+.adopt-btn {
+  background: #5b8bd6;
+  color: white;
+  border: 1px solid #5b8bd6;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.adopt-btn:hover {
+  background: white;
+  color: #5b8bd6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.adopt-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.dog-image-wrapper {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  border-bottom-left-radius: 50% 20%;
+  border-bottom-right-radius: 50% 20%;
+}
+
+.dog-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagination{
+display:flex;
+justify-content:center;
+gap:8px;
+margin-top:10px;
+margin-bottom: 20px;
+}
+
+.pagination button {
+  border: 1px solid #5b8bd6;
+  background: white;
+  color: #5b8bd6;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+
+.pagination button:hover {
+  background: #5b8bd6;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.page-btn{
+border:1px solid #5b8bd6;
+background:white;
+padding:6px 10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+#prev-btn,
+#next-btn {
+  border: 1px solid #5b8bd6;
+  background: white;
+  color: #5b8bd6;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+#prev-btn:hover,
+#next-btn:hover {
+  background: #5b8bd6;
+  color: white;
+}
+
+#prev-btn:disabled,
+#next-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+
+#Dog-Care-Tips{
+background:#1f4d7a;
+padding:40px 20px;
+text-align:center;
+color:white;
+}
+
+#Dog-Care-Tips h2{
+    margin-bottom: 40px;
+}
+
+.tips-container{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+margin-top:20px;
+}
+
+.tip-btn{
+background:transparent;
+border:1px solid white;
+color:white;
+padding:10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.care-section {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.care-item {
+  background: #1f4d7a;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.care-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+  padding: 0;
+  justify-content: center;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.care-content {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.care-content.open {
+  max-height: 200px;
+  margin-top: 10px;
+}
+
+
+#Adoption-Form{
+background:#2d3556;
+padding:40px 20px;
+color:white;
+text-align:center;
+}
+
+#adoption-form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+margin-top:20px;
+}
+
+#adoption-form input,
+#adoption-form textarea{
+padding:10px;
+border-radius:6px;
+border:none;
+}
+
+#adoption-form button{
+background:#5b8bd6;
+color:white;
+border:none;
+padding:10px;
+border-radius:8px;
+cursor:pointer;
+transition:0.25s ease;
+}
+
+#adoption-form button:hover {
+  background:white;
+  color:#5b8bd6;
+  transform: translateY(-2px);
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+#adoption-form button:active {
+  transform: translateY(0);
+  box-shadow:none;
+}
+
+
+footer{
+background:#666;
+color:white;
+padding:20px;
+margin-top:40px;
+}
+
+.footer-container{
+max-width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+text-align:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+footer h3{
+margin-bottom:6px;
+}
+
+footer {
+  margin-top: 0;
+}
+
+
+@media (max-width: 800px) {
+
+  html {
+    font-size: 80%;
+  }
+
+  .hero-text {
+    font-size: 1.6rem;
+    max-width: 300px;
+  }
+
+  #Dog-Container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .dog-card {
+    transform: scale(0.9);
+  }
+
+  .feature-card {
+    transform: scale(0.9);
+  }
+}
+
+@media (max-width: 991px) and (min-width: 501px) {
+
+  .hero-text {
+    font-size: 1.8rem;
+    max-width: 300px;
+    left: 8%;
+    top: 55%;
+  }
+
+  .hero-container {
+    height: 260px;
+  }
+}
+
+@media (max-width: 663px) and (min-width: 501px) {
+
+  footer {
+    padding: 20px 10px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-container h3 {
+    font-size: 1.1rem;
+  }
+
+  .footer-container p {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  .footer-container > div {
+    margin-bottom: 8px;
+  }
+}
+
+@media (max-width: 700px) and (min-width: 501px) {
+
+  .hero-container {
+    height: 210px;
+  }
+
+  .hero-text {
+    font-size: 1.3rem;
+    max-width: 220px;
+    left: 6%;
+    top: 58%;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 500px) {
+
+  html {
+    font-size: 60%;
+  }
+
+  #navbar a {
+    font-size: 0.75rem;
+    padding: 2px 4px;
+  }
+
+  .hero-container {
+    height: 180px;
+  }
+
+  .hero-text {
+    font-size: 1.2rem;
+    left: 5%;
+    max-width: 220px;
+  }
+
+  .feature-card {
+    width: 95%;
+    transform: scale(0.8);
+  }
+  .dog-card img,
+  .dog-image-wrapper img {
+    height: 90px;
+    object-fit: cover;
+  }
+
+  .dog-image-wrapper {
+    height: 90px;
+  }
+
+  .dog-card {
+    transform: scale(0.85);
+  }
+
+  .dog-card h3 {
+    font-size: 1rem;
+    margin: 6px 0;
+  }
+
+  .adopt-btn {
+    padding: 4px 10px;
+    font-size: 0.9rem;
+  }
+
+  #adoption-form {
+    transform: scale(0.85);
+    width: 100%;
+  }
+
+  #adoption-form button {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

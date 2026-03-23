@@ -1,0 +1,13 @@
+{
+  "name": "adoption-dog-website",
+  "version": "1.0.0",
+  "description": "Dog adoption website project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node \"Website 2.0/server.js\""
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "lodash": "^4.17.23"
+  }
+}

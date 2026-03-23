@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Home 4 Paws
+    </title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap"
+    rel="stylesheet">
+  </head>
+  
+  <body>
+    <header>
+      <div class="header-inner">
+        <h1 id="web_name">
+          Home 4 Paws
+        </h1>
+        <nav id="navbar">
+          <ul>
+            <li>
+              <a href="#Dog-Adoption-Section">
+                Adoption
+              </a>
+            </li>
+            <li>
+              <a href="#Dog-Care-Tips">
+                Care Tips
+              </a>
+            </li>
+            <li>
+              <a href="#Adoption-Form">
+                Form
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section id="hero">
+      <div class="hero-container">
+        <img src="Dogs.jpg" alt="dogs">
+        <div class="hero-text">
+          Find Your Perfect Dog Best Friend Here!
+        </div>
+      </div>
+    </section>
+    <section class="feature-section">
+      <div class="feature-card">
+        <h3>
+          Adoption
+        </h3>
+        <p>
+          Browse available dogs ready for adoption.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>
+          Care Tips
+        </h3>
+        <p>
+          Learn how to take care of your dog properly.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>
+          Form
+        </h3>
+        <p>
+          Fill out the adoption form to start the process.
+        </p>
+      </div>
+    </section>
+    <main class="main-wrapper">
+      <section id="Dog-Adoption-Section">
+        <h2>
+          ᵔᴥᵔ Dog Adoptions ᵔᴥᵔ
+        </h2>
+        <p class="sub-title">
+          Find Your Next Best Friend Here!
+        </p>
+        <div id="Dog-Container">
+        </div>
+        <div class="pagination">
+          <button id="prev-btn">
+            ◀
+          </button>
+          <button class="page-btn" data-page="1">
+            1
+          </button>
+          <button class="page-btn" data-page="2">
+            2
+          </button>
+          <button class="page-btn" data-page="3">
+            3
+          </button>
+          <button id="next-btn">
+            ▶
+          </button>
+        </div>
+      </section>
+      <section id="Dog-Care-Tips" class="care-section">
+        <h2>
+          ᵔᴥᵔ Dog Care Tips ᵔᴥᵔ
+        </h2>
+        <div class="care-grid">
+          <div class="care-item">
+            <button class="care-header">
+              <span class="title">
+                1. Proper Nutrition
+              </span>
+            </button>
+            <div class="care-content">
+              Feed your dog high-quality food suitable for its age and size.
+            </div>
+          </div>
+          <div class="care-item">
+            <button class="care-header">
+              <span class="title">
+                2. Regular Exercise
+              </span>
+            </button>
+            <div class="care-content">
+              Daily walks and playtime keep dogs healthy and active.
+            </div>
+          </div>
+          <div class="care-item">
+            <button class="care-header">
+              <span class="title">
+                3. Vet Checkups
+              </span>
+            </button>
+            <div class="care-content">
+              Routine vet visits help detect health issues early.
+            </div>
+          </div>
+          <div class="care-item">
+            <button class="care-header">
+              <span class="title">
+                4. Training
+              </span>
+            </button>
+            <div class="care-content">
+              Basic training improves behavior and strengthens your bond.
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="Adoption-Form">
+        <h2>
+          ᵔᴥᵔ Adoption Form ᵔᴥᵔ
+        </h2>
+        <form id="adoption-form">
+          <label for="name">
+            Full Name
+          </label>
+          <input type="text" id="name" required>
+          <label for="email">
+            Email Address
+          </label>
+          <input type="email" id="email" required>
+          <label for="number">
+            Phone Number
+          </label>
+          <input type="tel" id="number" required>
+          <label for="selected-dog">
+            Selected Dog
+          </label>
+          <input type="text" id="selected-dog" readonly required>
+          <label for="intention">
+            Why do you want to adopt?
+          </label>
+          <textarea id="intention" rows="4" required>
+          </textarea>
+          <button type="submit">
+            Submit
+          </button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div>
+          <h3>
+            Home 4 Paws
+          </h3>
+          <p>
+            Spend time with a friend
+          </p>
+        </div>
+        <div>
+          <p>
+            © 2025 Home 4 Paws | All rights reserved.
+          </p>
+        </div>
+        <div>
+          <h3>
+            Contact Us
+          </h3>
+          <p>
+            Email: tylercortez777@gmail.com
+          </p>
+          <p>
+            Phone: 052 229 4189
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="index.js">
+    </script>
+  </body>
+
+</html>
